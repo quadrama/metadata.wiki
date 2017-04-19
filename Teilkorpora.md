@@ -29,6 +29,9 @@ nicht in github eingetragen(, weil sie nicht im Textkorpus vertreten sind):
 * Die Hausfranzösin, 1744 Luise Gottsched
 * Der Bock im Prozesse, 1744 Quistorp
 * Der Unempfindliche, 1745 Uhlich
-* Die Ärzte (1745 Mylius)
-* Der Unerträgliche (1746 Mylius)
-"junger Lessing" wird als Schreiber sächsischer Typenkomödien ausgewiesen, jedoch nicht genauer abgegrenzt, was dazu zählt
+* Die Ärzte, 1745 Christlob Mylius
+* Der Unerträgliche, 1746  Christlob Mylius
+* der "junge Lessing" wird als Schreiber sächsischer Typenkomödien ausgewiesen, jedoch nicht genauer abgegrenzt, was dazu zähle
+
+**Infos zum Realismus (von Martin**
+
